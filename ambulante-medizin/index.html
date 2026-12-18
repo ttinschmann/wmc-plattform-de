@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ambulante Medizin | WMC Healthcare</title>
+<link rel="stylesheet" href="assets/css/wmc-ambulant.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="logo" href="#start" aria-label="WMC Healthcare, zur Startseite Ambulante Medizin">WMC<small>HEALTHCARE</small></a>
+<nav class="main" aria-label="Hauptnavigation">
+<a href="#leistungen" data-v="leistungen">Leistungen</a><a href="#arbeitsweise" data-v="arbeitsweise">So arbeiten wir</a><a href="#kompass" data-v="kompass">Ambulant-Kompass</a><a href="#kontakt">Kontakt</a>
+</nav>
+</div></header>
+
+<!-- ============ Startseite: sechs Akte ============ -->
+<main class="view" id="v-main">
+
+<!-- Akt 1 -->
+<section class="hero" id="start">
+<div class="ph ph-img ph-hero"><img src="assets/img/wmc-amb_hero-start_v1.jpg" alt="Ärztin, Geschäftsführerin und Berater im Gespräch in einem hellen Klinikflur" decoding="async"></div>
+<div class="hero-in"><div class="hero-card">
+<div><h1>Ambulante Medizin</h1><p class="sub">Vom Patientenpfad her gedacht.<br>Strategie, Prozessorganisation und Umsetzung aus einer Hand.</p></div>
+<div class="kbox"><b>Wissen Sie, wo Ihre ambulante Medizin steht?</b><p class="p" style="font-size:15px">Der Ambulant-Kompass zeigt es Ihnen in 13 Bausteinen. Kostenfrei, Ihr Bericht kommt direkt im Anschluss.</p><a class="btn" href="#k-bogen">Ambulant-Kompass starten</a></div>
+</div></div>
+</section>
+
+<!-- Akt 2 -->
+<section class="sec" style="padding-bottom:56px"><div class="wrap">
+<h2 class="h2" style="font-size:clamp(28px,3.4vw,38px);max-width:1000px">Ambulante Strukturen von Krankenhäusern scheitern selten an der Medizin, sondern an der Steuerung.</h2>
+<p class="lead" style="max-width:900px">Sitze werden nicht ausgeschöpft, Leistungen laufen über den falschen Vergütungsweg, Patienten gehen zwischen Praxis und Station verloren. Wer ambulante Medizin in den Strukturen von gestern erbringt, verliert Fälle und Erlöse.</p>
+<p class="nowline"><b>Aktuell</b> Die Notfallreform ist beschlossen und gilt in Teilen ab 1. Januar 2027. Für Eingriffe ohne Übernachtung gilt 2027 eine eigene, niedrigere Hybrid-DRG-Pauschale; zum 1. Januar 2028 entfallen die Hybrid-DRG, dann sollen Kurzzeitfallpauschalen folgen.</p>
+</div></section>
+
+<!-- Akt 3 -->
+<section id="ansatz">
+<div class="wrap" style="padding-block:0 28px">
+<p class="kick">Der ganzheitliche WMC-Ansatz</p>
+<h2 class="h2">Wir durchleuchten Ihre Strukturen.</h2>
+<p class="lead">Krankenhaus und MVZ gehören zusammen. In ihren Strukturen liegen drei Ebenen und 13 Bausteine, an denen sich entscheidet, ob ambulante Medizin gelingt. Scrollen Sie hinein.</p>
+</div>
+<div class="story" id="story">
+<div class="stage" id="stage">
+<div class="bar wrap"><button class="play" id="play" type="button">Film abspielen (45 s)</button><div class="chips" id="chips" role="group" aria-label="Abschnitte der Erzählung"></div></div>
+<div class="cw" id="cw">
+<canvas id="gl" role="img" aria-label="3D-Modell von Krankenhaus und MVZ, die unter einem Dach zusammenfinden und sich in drei Ebenen öffnen"></canvas>
+<div id="labels"></div>
+<svg id="ov" viewBox="0 0 960 600" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><defs><filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#3C261D" flood-opacity=".14"/></filter></defs><g id="ovg"></g></svg>
+<div class="caption" id="caption" aria-live="polite"></div>
+<div class="panel hidden" id="panel"><p class="lv" id="plv"></p><p class="q" id="pq"></p><ol id="pl"></ol></div>
+<div class="cta hidden" id="cta"><a class="btn" href="#k-bogen">Ambulant-Kompass starten</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Akt 4 -->
+<section class="sec" id="fragen3"><div class="wrap">
+<p class="kick">Drei Ebenen, drei Fragen</p>
+<h2 class="h2">Drei Fragen, die wir für Sie beantworten.</h2>
+<div class="col3" style="margin-top:28px">
+<article class="qcard" style="border-top-color:#3C261D">
+<p class="lvl" style="color:#3C261D">Strategie</p>
+<h3>Sind Sie strategisch richtig aufgestellt?</h3>
+<p class="p">Wofür brauchen Sie ambulante Medizin, an welchem Standort, über welchen Vergütungsweg und mit welchen Partnern?</p>
+<ul><li>Ambulante Strategie für Krankenhaus und MVZ</li><li>Klinikambulanzen und ASV</li><li>Gründung kommunaler MVZ</li></ul>
+</article>
+<article class="qcard" style="border-top-color:#998579">
+<p class="lvl" style="color:#735C4F">Betriebsorganisation</p>
+<h3>Wie verbessern Sie Ihr Ergebnis im Betrieb?</h3>
+<p class="p">Wo gehen zwischen Termin, Sprechstunde und Abrechnung Zeit, Erlös oder Patienten verloren?</p>
+<ul><li>MVZ-Analyse und Sanierung</li><li>Abrechnung und Controlling</li><li>Digitalisierung und KI</li></ul>
+</article>
+<article class="qcard" style="border-top-color:#4E5766">
+<p class="lvl" style="color:#4E5766">Rechtsrahmen</p>
+<h3>Sind Sie rechtlich auf der sicheren Seite?</h3>
+<p class="p">Sind Genehmigungen, Pflichten und Abrechnung so aufgestellt, dass sie jeder Prüfung standhalten?</p>
+<ul><li>Audit, QM und Compliance</li><li>Prüfsichere Abrechnung</li><li>Kauf und Verkauf von Praxen und Sitzen</li></ul>
+</article>
+</div>
+<p style="margin-top:28px"><a class="btn2" href="#leistungen">Leistungen und häufige Fragestellungen</a></p>
+</div></section>
+
+<!-- Akt 5 -->
+<section class="sec" style="background:var(--soft)"><div class="wrap">
+<p class="kick">Unser Weg mit Ihnen</p>
+<h2 class="h2">Erst die Landkarte, dann die Tiefe, wo sie sich lohnt.</h2>
+<ol class="way">
+<li class="k"><b>Ambulant-Kompass</b><span>Wo steht Ihre ambulante Medizin nach eigener Einschätzung?</span></li>
+<li><b>Basis-Check</b><span>Wo steht Ihre ambulante Medizin gegen Markt und Fachgruppe?</span></li>
+<li><b>Performance-Check</b><span>Wo verliert Ihre ambulante Medizin Zeit, Erlös und Sicherheit?</span></li>
+<li><b>Fokus-Check</b><span>Welche Konzepte und Strukturen bringen Sie in Ihren Handlungsfeldern weiter?</span></li>
+<li><b>Umsetzungsbegleitung</b><span>Wie werden die Maßnahmen wirksam?</span></li>
+</ol>
+<p style="margin-top:28px"><a class="btn2" href="#arbeitsweise">Mehr erfahren</a></p>
+</div></section>
+
+<!-- Akt 6 -->
+<section style="padding-block:48px 0"><div class="wrap">
+<p class="reportline"><b>Ambulant-Report 2027</b> erscheint im 1. Quartal 2027: Auswertungen, Fallbeispiele und Einschätzungen aus der Praxis. <a href="#anfrage" data-anliegen="report">Benachrichtigen lassen</a></p>
+</div></section>
+
+<section class="sec"><div class="wrap split">
+<div class="ph ph-img ph-mitte" style="min-height:340px"><img src="assets/img/wmc-amb_warum-wmc_v1.jpg" alt="Beraterin bespricht mit Klinikvertretern Ergebnisse am Tisch" loading="lazy" decoding="async"></div>
+<div>
+<h2 class="h2">Warum WMC</h2>
+<h3 class="h3">Ärztlich geführt. Operativ erprobt.</h3>
+<p class="p">Unsere Leitung hat ambulante Strukturen eines großen Klinikträgers selbst verantwortet: MVZ, Zukäufe, ASV und digitale Versorgungsmodelle.</p>
+<p class="p">Wir arbeiten mit festen Erfassungs- und Auswertungsregeln. So sind Ergebnisse über Standorte und Jahre vergleichbar.</p>
+<p class="p">Ärzte, Praxisteams, Betriebsrat und Datenschutz binden wir von Beginn an ein.</p>
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:0" id="kontakt"><div class="wrap">
+<div class="row" style="gap:40px;border-top:1px solid var(--line);padding-top:64px">
+<div class="ph ph-img ph-portrait" style="width:200px;height:240px"><img src="assets/img/wmc-amb_portrait-doerr_v1.jpg" alt="Dr. med. Susanne Dörr, MHBA" loading="lazy" decoding="async"></div>
+<div style="flex:1 1 360px">
+<p class="kick">Ihre Ansprechpartnerin</p>
+<div style="font-size:26px;font-weight:700;color:var(--ink)">Dr. med. Susanne Dörr, MHBA</div>
+<p class="p" style="margin:6px 0 16px">Principal Ambulante Medizin, Digitalisierung und Daten</p>
+<p class="p"><span data-kontakt-mail></span></p>
+<div class="row"><a class="btn" href="#anfrage">Gespräch anfragen</a><a class="btn2" href="#kompass">Ambulant-Kompass starten</a></div>
+</div>
+</div>
+<div id="anfrage" class="anfrage">
+<h2 class="h2" style="font-size:26px;margin-bottom:8px">Gespräch anfragen</h2>
+<p class="p">Schreiben Sie uns kurz, worum es geht. Wir melden uns bei Ihnen und stimmen einen Termin ab.</p>
+<form id="af" novalidate>
+<div class="kform">
+<label>Name *<input id="a-name" autocomplete="name"></label>
+<label>E-Mail *<input id="a-mail" type="email" autocomplete="email"></label>
+<label>Telefon<input id="a-tel" type="tel" autocomplete="tel"></label>
+<label>Einrichtung<input id="a-einr" autocomplete="organization"></label>
+</div>
+<label class="afull">Ihr Anliegen<textarea id="a-text" rows="4"></textarea></label>
+<div class="kcons">
+<label><input type="checkbox" id="a-ok"><span>Ich willige ein, dass WMC Healthcare meine Angaben zur Bearbeitung meiner Anfrage verwendet. *</span></label>
+<p class="knote">Einzelheiten finden Sie in der <a data-link="datenschutz" href="#" style="color:var(--ink)">Datenschutzerklärung</a>.</p>
+</div>
+<input type="text" id="a-hp" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="kerr" id="a-err" hidden role="alert"></p>
+<button class="btn" type="submit">Anfrage senden</button>
+<div class="sendstatus" id="a-status" hidden></div>
+<p class="knote testonly" style="margin-top:10px">Testbetrieb: Es werden keine Daten gesendet.</p>
+</form>
+</div>
+</div></section>
+</main>
+
+<!-- ============ Leistungen ============ -->
+<main class="view" id="v-leistungen" hidden>
+<section class="sec" style="background:var(--soft);padding-block:72px"><div class="wrap">
+<p class="kick">Leistungen</p>
+<h1 class="ph1">Drei Fragen, eine Antwort aus einer Hand.</h1>
+<p class="lead">Wir ordnen unsere Leistungen nach den drei Ebenen, auf denen sich ambulante Medizin entscheidet.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="col3">
+<div>
+<p class="qh"><small style="color:#3C261D">Strategie</small>Sind Sie strategisch richtig aufgestellt?</p>
+<div class="li"><b>Ambulante Strategie</b><span>Gesamtkonzept für Krankenhaus und MVZ, Zielbild Leistungsportfolio</span></div>
+<div class="li"><b>Klinikambulanzen und ASV</b><span>Sprechstunden, Ermächtigungen, Hochschulambulanz und ASV dem richtigen Weg zuordnen</span></div>
+<div class="li"><b>Ambulantisierung und Vergütungswege</b><span>Ambulantes Operieren, Hybrid-DRG, Kurzzeitfälle</span></div>
+<div class="li"><b>Gründung kommunaler MVZ</b><span>Vom Kreistagsbeschluss bis zur Eröffnung</span></div>
+<div class="li"><b>Sektorenübergreifende Versorgungseinrichtung</b><span>Krankenhaus umwandeln statt schließen</span></div>
+<div class="li"><b>Notfallreform und Kooperationspraxis</b><span>Integrierte Notfallzentren, Kooperation mit der KV</span></div>
+</div>
+<div>
+<p class="qh" style="border-top-color:#998579"><small style="color:#735C4F">Betriebsorganisation</small>Wie verbessern Sie Ihr Ergebnis im Betrieb?</p>
+<div class="li"><b>MVZ-Analyse und Sanierung</b><span>Was jedes MVZ selbst erwirtschaftet, und warum</span></div>
+<div class="li"><b>Patientensteuerung, Prozesse und Personaleinsatz</b><span>Sprechstunden, Abläufe, Personaleinsatzplanung, Raumkonzept</span></div>
+<div class="li"><b>Abrechnung und Controlling</b><span>Budgetauslastung, nicht abgerechnete Leistungen, Steuerungskennzahlen</span></div>
+<div class="li"><b>Sachkosten</b><span>Kosten richtig zuordnen und gegen Vergleichswerte prüfen</span></div>
+<div class="li"><b>Digitalisierung und KI</b><span>Praxissoftware, digitale Abläufe, telemedizinische Versorgung</span></div>
+</div>
+<div>
+<p class="qh" style="border-top-color:#4E5766"><small style="color:#4E5766">Rechtsrahmen</small>Sind Sie rechtlich auf der sicheren Seite?</p>
+<div class="li"><b>Audit, QM und Compliance</b><span>Ärztliche Leitung, Genehmigungen, Fristen, QM-Handbuch</span></div>
+<div class="li"><b>Prüfsichere Abrechnung</b><span>Plausibilitäts- und Wirtschaftlichkeitsprüfung vorbereiten</span></div>
+<div class="li"><b>Praxen und Sitze kaufen und verkaufen</b><span>Kandidaten, Kaufpreis, Prüfung vor dem Abschluss</span></div> <div class="li" data-cyber><b>Cyber-Sicherheit</b><span>Schutz von Patientendaten und Systemen; <a data-link="cyber" href="#" style="color:var(--ink);font-weight:700">Cyber-Check in einer Minute</a></span></div>
+</div>
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:0" id="anlaesse"><div class="wrap split" style="align-items:flex-start">
+<div style="flex:1 1 320px;max-width:400px">
+<h2 class="h2">Mit welcher Frage kommen Sie zu uns?</h2>
+<p class="p">Häufige Fragestellungen unserer Kunden. Klicken Sie auf eine Frage, um unsere Antwort zu sehen.</p>
+<div class="ph ph-img ph-mitte" style="min-height:220px;margin-top:24px"><img src="assets/img/wmc-amb_besprechung_v1.jpg" alt="Arzt und Beraterin besprechen eine Skizze" loading="lazy" decoding="async"></div>
+</div>
+<div style="flex:2 1 520px">
+<details class="f" open><summary>Unser MVZ schreibt Verluste, und wir wissen nicht genau, warum.</summary><div class="a"><p class="p">Wir zeigen mit dem Basis-Check, was jedes MVZ selbst erwirtschaftet, getrennt von Zuweisungen und Umlagen, und wo Leistung oder Kosten vom Vergleich abweichen. Danach planen wir die Maßnahmen.</p><span class="tag">Kommunale Träger</span><span class="tag">Klinikgruppen</span></div></details>
+<details class="f"><summary>Der Kreis will die Versorgung sichern und ein eigenes MVZ gründen.</summary><div class="a"><p class="p">Wir begleiten die Gründung kommunaler MVZ: Bedarf, Trägerschaft, Rechtsform, Sitze, Sicherheiten, ärztliche Leitung und Zulassung bis zur Eröffnung.</p><span class="tag">Kommunale Träger</span></div></details>
+<details class="f"><summary>Wir wollen unsere Klinikambulanzen ordnen und spezialisierte Leistungen ohne Budgetgrenze anbieten.</summary><div class="a"><p class="p">Wir ordnen Sprechstunden, Ermächtigungen, Hochschulambulanz und ASV dem richtigen Weg zu, bauen die ASV mit Ihnen auf und betreiben sie nach der Berechtigung wirtschaftlich.</p><span class="tag">Kommunale Träger</span><span class="tag">Klinikgruppen</span></div></details>
+<details class="f"><summary>2027 ändern sich Notfallversorgung und Vergütung. Was heißt das für unser Haus?</summary><div class="a"><p class="p">Wir klären die Standortfrage bei den Integrierten Notfallzentren, prüfen Ihr MVZ als Kooperationspraxis und rechnen die Erlösfolgen der neuen Vergütung kurzer Eingriffe als Szenario.</p><span class="tag">Kommunale Träger</span><span class="tag">Klinikgruppen</span></div></details>
+<details class="f"><summary>Jedes unserer Häuser macht ambulant etwas anderes. Wir brauchen eine Linie.</summary><div class="a"><p class="p">Wir entwickeln die ambulante Strategie der Gruppe, finden je Patientenpfad die beste Lösung, legen sie als Standard fest und führen sie an allen Standorten ein.</p><span class="tag">Klinikgruppen</span></div></details>
+<details class="f"><summary>Sind wir bei Genehmigungen, Pflichten und Abrechnungsprüfungen sicher?</summary><div class="a"><p class="p">Wir erfassen alle Pflichten und Fristen, prüfen Genehmigungen, ärztliche Leitung und QM und bereiten Sie auf Plausibilitäts- und Wirtschaftlichkeitsprüfungen vor.</p><span class="tag">Kommunale Träger</span><span class="tag">Klinikgruppen</span><span class="tag">Beteiligungsgesellschaften</span></div></details>
+<details class="f"><summary>Wir wollen Praxen zukaufen oder ein MVZ verkaufen.</summary><div class="a"><p class="p">Wir vergleichen Kandidaten, plausibilisieren Kaufpreis und Ertragswert und prüfen die medizinische und operative Substanz vor Kauf oder Verkauf.</p><span class="tag">Klinikgruppen</span><span class="tag">Beteiligungsgesellschaften</span></div></details>
+<details class="f"><summary>Unser Krankenhaus ist in dieser Form nicht zu halten.</summary><div class="a"><p class="p">Wir prüfen die Umwandlung in eine sektorenübergreifende Versorgungseinrichtung: Wirtschaftlichkeitsrechnung, Konzept, Antrag beim Land und Begleitung bis zum Betrieb.</p><span class="tag">Kommunale Träger</span></div></details>
+<div style="border-top:1px solid var(--line)"></div>
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<div class="row" style="gap:28px;border-top:1px solid var(--line);padding-top:48px;justify-content:space-between">
+<div style="flex:1 1 420px"><h2 class="h2" style="font-size:26px;margin-bottom:8px">Nicht sicher, wo Sie anfangen?</h2><p class="p">Der Ambulant-Kompass zeigt Ihnen kostenfrei Ihre drei wichtigsten Handlungsfelder.</p></div>
+<div class="row"><a class="btn" href="#k-bogen">Ambulant-Kompass starten</a><a class="btn2" href="#anfrage">Gespräch anfragen</a></div>
+</div>
+</div></section>
+</main>
+
+<!-- ============ Ambulant-Kompass ============ -->
+<main class="view" id="v-kompass" hidden>
+<section class="hero">
+<div class="ph ph-img ph-hero"><img src="assets/img/wmc-amb_hero-kompass_v1.jpg" alt="Beraterin bespricht mit Geschäftsführung und Ärzten ein Ergebnis am Tablet" decoding="async"></div>
+<div class="hero-in"><div class="hero-card">
+<div><h1>Ambulant-Kompass</h1><p class="sub">Wo steht Ihre ambulante Medizin?<br>Ihr Profil in 13 Bausteinen, kostenfrei und direkt als Bericht.</p></div>
+<div class="row" style="justify-content:flex-end"><a class="btn" href="#k-bogen">Ambulant-Kompass starten</a><a class="btn2" href="#k-team">Ihr Team einladen</a></div>
+</div></div>
+</section>
+
+<section class="sec" style="padding-bottom:40px"><div class="wrap"><div class="facts">
+<div class="fact"><b>13 Bausteine</b><span>in drei Ebenen, von der Strategie bis zum Rechtsrahmen</span></div>
+<div class="fact"><b>Kostenfrei</b><span>vollständig automatisiert ausgewertet</span></div>
+<div class="fact"><b>Drei Einstiege</b><span>für MVZ, für Krankenhäuser mit Klinikambulanzen oder für beides</span></div>
+<div class="fact"><b>5 bis maximal 10 Minuten</b><span>kurze Fragen, die aufeinander aufbauen</span></div>
+</div></div></section>
+
+<section class="sec" style="padding-top:40px"><div class="wrap split" style="align-items:flex-start">
+<div>
+<h2 class="h2">So läuft es ab</h2>
+<div style="display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;gap:18px"><div class="num">1</div><div><div class="h3">Einstieg wählen</div><p class="p">MVZ, Krankenhaus mit Klinikambulanzen oder Krankenhaus mit Klinikambulanzen und MVZ. Die Fragen passen sich an.</p></div></div>
+<div style="display:flex;gap:18px"><div class="num">2</div><div><div class="h3">Fragen beantworten</div><p class="p">Je Baustein kurze Ja-Nein-Fragen, die aufeinander aufbauen. Sie brauchen keine Unterlagen.</p></div></div>
+<div style="display:flex;gap:18px"><div class="num">3</div><div><div class="h3">Bericht erhalten</div><p class="p">Ihr Profil kommt als PDF per E-Mail, mit Ihren drei wichtigsten Handlungsfeldern und ersten Maßnahmenempfehlungen.</p></div></div>
+<div style="display:flex;gap:18px"><div class="num">4</div><div><div class="h3">Ergebnis besprechen</div><p class="p">Im unverbindlichen Erstgespräch ordnen wir Ihr Ergebnis gemeinsam ein. Ein Gespräch können Sie direkt aus dem Bericht anfragen.</p></div></div>
+</div>
+<p class="p" style="margin-top:20px;font-size:15px">Den Ambulant-Kompass erreichen Sie hier, per QR-Code auf Kongressen oder per E-Mail als Vorbereitung auf ein Gespräch mit uns.</p>
+</div>
+<div>
+<h2 class="h2">Die 13 Bausteine</h2>
+<div class="dimgrid">
+<div class="dg"><h3>Strategie</h3><ul><li>Strategisches Ziel</li><li>Markt und Wettbewerb</li><li>Leistungsportfolio und Vergütungswege</li><li>Kooperation</li></ul><h3 style="margin-top:22px;border-bottom-color:#4E5766">Rechtsrahmen</h3><ul><li>Regulatorik und Compliance</li></ul></div>
+<div class="dg"><h3 style="border-bottom-color:#998579">Betriebsorganisation</h3><ul><li>Patientensteuerung</li><li>Prozesse</li><li>Personaleinsatz</li><li>Abrechnung und Budgetsteuerung</li><li>Controlling</li><li>Sachkosten</li><li>Digitalisierung und KI</li><li>Räume und Infrastruktur</li></ul></div>
+</div>
+</div>
+</div></section>
+
+<section class="sec" style="background:var(--soft)"><div class="wrap split">
+<div>
+<h2 class="h2">Was Sie erhalten</h2>
+<ul class="ul">
+<li>Ihr Profil als Spinnennetz über alle 13 Bausteine, mit dem Zielwert Stufe 4</li>
+<li class="o">Ihre drei wichtigsten Handlungsfelder</li>
+<li>Erste Maßnahmenempfehlungen, die Sie schnell umsetzen können</li>
+<li>Freiwillig: ein grober Vergleich Ihrer Arztsitze mit dem Median der Fachgruppe („Ihr Haus in Zahlen“)</li> <li>Einladung zum unverbindlichen Erstgespräch</li>
+</ul>
+<p class="p" style="margin-top:14px;font-size:15px">Sobald genügend Teilnehmer vorliegen, ordnen wir Ihr Ergebnis zusätzlich im Vergleich ein.</p>
+</div>
+<div class="card">
+<div style="font-size:13px;color:var(--muted);margin-bottom:8px">Beispielprofil, fiktiv</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" style="width:100%;height:auto;display:block" role="img" aria-label="Beispielprofil über 13 Bausteine mit Zielwert Stufe 4 und drei markierten Handlungsfeldern" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<polygon points="600.0,321.0 625.1,327.2 644.4,344.3 653.6,368.5 650.5,394.1 635.8,415.4 612.9,427.4 587.1,427.4 564.2,415.4 549.5,394.1 546.4,368.5 555.6,344.3 574.9,327.2" fill="none" stroke="#E4DCD7" stroke-width="1.2"/>
+<polygon points="600.0,267.0 650.2,279.4 688.9,313.6 707.2,362.0 701.0,413.3 671.6,455.8 625.8,479.9 574.2,479.9 528.4,455.8 499.0,413.3 492.8,362.0 511.1,313.6 549.8,279.4" fill="none" stroke="#E4DCD7" stroke-width="1.2"/>
+<polygon points="600.0,213.0 675.3,231.6 733.3,283.0 760.8,355.5 751.5,432.4 707.4,496.3 638.8,532.3 561.2,532.3 492.6,496.3 448.5,432.4 439.2,355.5 466.7,283.0 524.7,231.6" fill="none" stroke="#E4DCD7" stroke-width="1.2"/>
+<polygon points="600.0,159.0 700.4,183.7 777.8,252.3 814.4,349.0 802.0,451.6 743.2,536.7 651.7,584.7 548.3,584.7 456.8,536.7 398.0,451.6 385.6,349.0 422.2,252.3 499.6,183.7" fill="none" stroke="#E4DCD7" stroke-width="1.2"/>
+<polygon points="600.0,105.0 725.5,135.9 822.2,221.6 868.0,342.5 852.5,470.7 779.0,577.1 664.6,637.2 535.4,637.2 421.0,577.1 347.5,470.7 332.0,342.5 377.8,221.6 474.5,135.9" fill="#FBF8F6" stroke="#E4DCD7" stroke-width="1.2"/>
+<line x1="600" y1="375" x2="600.0" y2="105.0" stroke="#E4DCD7" stroke-width="1.2"/>
+<line x1="600" y1="375" x2="725.5" y2="135.9" stroke="#E4DCD7" stroke-width="1.2"/>
+<line x1="600" y1="375" x2="822.2" y2="221.6" stroke="#E4DCD7" stroke-width="1.2"/>
+<line x1="600" y1="375" x2="868.0" y2="342.5" stroke="#E4DCD7" stroke-width="1.2"/>
+<line x1="600" y1="375" x2="852.5" y2="470.7" stroke="#E4DCD7" stroke-width="1.2"/>
+<line x1="600" y1="375" x2="779.0" y2="577.1" stroke="#E4DCD7" stroke-width="1.2"/>
+<line x1="600" y1="375" x2="664.6" y2="637.2" stroke="#E4DCD7" stroke-width="1.2"/>
+<line x1="600" y1="375" x2="535.4" y2="637.2" stroke="#E4DCD7" stroke-width="1.2"/>
+<line x1="600" y1="375" x2="421.0" y2="577.1" stroke="#E4DCD7" stroke-width="1.2"/>
+<line x1="600" y1="375" x2="347.5" y2="470.7" stroke="#E4DCD7" stroke-width="1.2"/>
+<line x1="600" y1="375" x2="332.0" y2="342.5" stroke="#E4DCD7" stroke-width="1.2"/>
+<line x1="600" y1="375" x2="377.8" y2="221.6" stroke="#E4DCD7" stroke-width="1.2"/>
+<line x1="600" y1="375" x2="474.5" y2="135.9" stroke="#E4DCD7" stroke-width="1.2"/>
+<polygon points="600.0,159.0 700.4,183.7 777.8,252.3 814.4,349.0 802.0,451.6 743.2,536.7 651.7,584.7 548.3,584.7 456.8,536.7 398.0,451.6 385.6,349.0 422.2,252.3 499.6,183.7" fill="none" stroke="#7A675C" stroke-width="3" stroke-dasharray="10 6"/>
+<polygon points="600.0,213.0 675.3,231.6 688.9,313.6 814.4,349.0 701.0,413.3 707.4,496.3 625.8,479.9 561.2,532.3 492.6,496.3 448.5,432.4 439.2,355.5 422.2,252.3 499.6,183.7" fill="#3C261D" fill-opacity="0.10" stroke="#3C261D" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="600.0" cy="213.0" r="4.5" fill="#3C261D"/>
+<circle cx="675.3" cy="231.6" r="4.5" fill="#3C261D"/>
+<circle cx="688.9" cy="313.6" r="9" fill="#D55D05"/>
+<circle cx="814.4" cy="349.0" r="4.5" fill="#3C261D"/>
+<circle cx="701.0" cy="413.3" r="9" fill="#D55D05"/>
+<circle cx="707.4" cy="496.3" r="4.5" fill="#3C261D"/>
+<circle cx="625.8" cy="479.9" r="9" fill="#D55D05"/>
+<circle cx="561.2" cy="532.3" r="4.5" fill="#3C261D"/>
+<circle cx="492.6" cy="496.3" r="4.5" fill="#3C261D"/>
+<circle cx="448.5" cy="432.4" r="4.5" fill="#3C261D"/>
+<circle cx="439.2" cy="355.5" r="4.5" fill="#3C261D"/>
+<circle cx="422.2" cy="252.3" r="4.5" fill="#3C261D"/>
+<circle cx="499.6" cy="183.7" r="4.5" fill="#3C261D"/>
+<text x="582.0" y="326.0" font-size="15" font-weight="700" fill="#998579" text-anchor="end" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">1</text>
+<text x="582.0" y="272.0" font-size="15" font-weight="700" fill="#998579" text-anchor="end" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">2</text>
+<text x="582.0" y="218.0" font-size="15" font-weight="700" fill="#998579" text-anchor="end" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">3</text>
+<text x="582.0" y="164.0" font-size="15" font-weight="700" fill="#998579" text-anchor="end" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">4</text>
+<text x="582.0" y="110.0" font-size="15" font-weight="700" fill="#998579" text-anchor="end" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">5</text>
+<text x="612.0" y="150.0" font-size="16" font-weight="700" fill="#7A675C" stroke="#FFFFFF" stroke-width="5" paint-order="stroke">Zielwert Stufe 4</text>
+<text x="600.0" y="71.0" font-size="18" font-weight="700" fill="#3C261D" text-anchor="middle">Strategisches Ziel</text>
+<text x="739.4" y="115.4" font-size="18" font-weight="700" fill="#3C261D" text-anchor="start">Markt &amp; Wettbewerb</text>
+<text x="846.9" y="200.6" font-size="18" font-weight="700" fill="#A04804" text-anchor="start">Leistungsportfolio &amp;</text>
+<text x="846.9" y="221.6" font-size="18" font-weight="700" fill="#A04804" text-anchor="start">Vergütungswege</text>
+<text x="897.8" y="344.8" font-size="18" font-weight="700" fill="#3C261D" text-anchor="start">Kooperation</text>
+<text x="880.5" y="487.4" font-size="18" font-weight="700" fill="#A04804" text-anchor="start">Patientensteuerung</text>
+<text x="798.9" y="605.6" font-size="18" font-weight="700" fill="#998579" text-anchor="start">Prozesse</text>
+<text x="671.8" y="684.3" font-size="18" font-weight="700" fill="#A04804" text-anchor="start">Personaleinsatz</text>
+<text x="528.2" y="674.3" font-size="18" font-weight="700" fill="#998579" text-anchor="end">Abrechnung &amp;</text>
+<text x="528.2" y="695.3" font-size="18" font-weight="700" fill="#998579" text-anchor="end">Budgetsteuerung</text>
+<text x="401.1" y="605.6" font-size="18" font-weight="700" fill="#998579" text-anchor="end">Controlling</text>
+<text x="319.5" y="487.4" font-size="18" font-weight="700" fill="#998579" text-anchor="end">Sachkosten</text>
+<text x="302.2" y="344.8" font-size="18" font-weight="700" fill="#998579" text-anchor="end">Digitalisierung &amp; KI</text>
+<text x="353.1" y="210.6" font-size="18" font-weight="700" fill="#998579" text-anchor="end">Räume &amp; Infrastruktur</text>
+<text x="460.6" y="105.4" font-size="18" font-weight="700" fill="#4E5766" text-anchor="end">Regulatorik &amp;</text>
+<text x="460.6" y="126.4" font-size="18" font-weight="700" fill="#4E5766" text-anchor="end">Compliance</text>
+<line x1="200" y1="770" x2="234" y2="770" stroke="#3C261D" stroke-width="4"/>
+<text x="244" y="776" font-size="17" fill="#5E4A40">Ihre Einschätzung</text>
+<line x1="463" y1="770" x2="497" y2="770" stroke="#7A675C" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="507" y="776" font-size="17" fill="#5E4A40">Zielwert (Stufe 4)</text>
+<circle cx="752" cy="770" r="8" fill="#D55D05"/>
+<text x="779" y="776" font-size="17" fill="#5E4A40">Ihre drei wichtigsten Handlungsfelder</text>
+</svg>
+<p style="margin:14px 0 4px"><a class="btn" href="#k-bogen">Ambulant-Kompass starten</a></p>
+</div>
+</div></section>
+
+<section class="sec" id="k-team"><div class="wrap split">
+<div class="card">
+<div style="font-size:13px;color:var(--muted);margin-bottom:8px">Team-Check, fiktiv: eine Linie je Rolle</div>
+<svg viewBox="0 0 480 300" style="width:100%;height:auto;display:block" role="img" aria-label="Mehrere übereinanderliegende Spinnennetze zeigen unterschiedliche Einschätzungen im Team" id="spider2"></svg>
+<div class="row" style="gap:18px;font-size:13px;color:var(--muted)"><span><span style="display:inline-block;width:18px;height:3px;background:#3C261D;vertical-align:middle"></span> Geschäftsführung</span><span><span style="display:inline-block;width:18px;border-top:2px dashed #998579;vertical-align:middle"></span> Ärzte</span><span><span style="display:inline-block;width:18px;height:3px;background:#4E5766;vertical-align:middle"></span> Praxismanagement</span></div>
+</div>
+<div>
+<h2 class="h2">Lassen Sie Ihr Team ausfüllen</h2>
+<p class="p">Laden Sie mehrere Berufsgruppen ein. Wo die Antworten auseinandergehen, zeigen sich oft die ersten Handlungsfelder. Sie erhalten einen gemeinsamen Bericht mit einer Linie je Rolle.</p>
+<div class="roles">
+<div><div class="h3" style="font-size:16px">Für MVZ</div><p class="p" style="font-size:15px">Geschäftsführung Klinik, Geschäftsführung MVZ, Ärztliche Leitung, Ärzte, Praxismanagement</p></div>
+<div><div class="h3" style="font-size:16px">Für das Krankenhaus</div><p class="p" style="font-size:15px">Geschäftsführung, Leitung ambulante Bereiche, Chefärzte, Personal ambulante Bereiche</p></div>
+</div>
+<p class="p" style="font-size:15px">Einzelne Antworten bleiben vertraulich. Rollen mit mehreren Personen zeigen wir erst ab drei Antworten getrennt.</p>
+<a class="btn2" href="#k-start">Ihr Team einladen</a>
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:0" data-cyber><div class="wrap"><div class="cyber" style="margin:0"><div><p class="kick" style="margin:0 0 4px">Ergänzend zum Ambulant-Kompass</p><b>Wie steht es um Ihre Cyber-Sicherheit?</b><p class="p" style="margin:6px 0 0;font-size:15px">Fünf Fragen, etwa eine Minute: erste Einordnung zu NIS-2, zur Registrierung beim BSI und zum Sofortprogramm Cybersicherheit des Bundes. Sie können den Cyber-Check unabhängig vom Ambulant-Kompass nutzen.</p></div><a class="btn2" data-link="cyber" href="#">Cyber-Check starten</a></div></div></section>
+<section class="sec" style="padding-top:0" id="k-start"><div class="wrap split" style="align-items:flex-start">
+<div>
+<h2 class="h2">Vertraulichkeit</h2>
+<p class="p">Ihre Antworten werden auf Servern in der Europäischen Union gespeichert und nur für Ihren Bericht und das Erstgespräch verwendet. Sie werden nicht an KI-Dienste übermittelt. Für Vergleiche werten wir sie ausschließlich anonymisiert aus. Sie können Ihre Einwilligung jederzeit widerrufen.</p>
+</div>
+<div style="background:var(--soft);padding:32px">
+<h2 class="h2" style="font-size:26px">Bereit?</h2>
+<p class="p">Für Ihren Bericht brauchen wir einige Angaben zu Ihrer Einrichtung: Trägerschaft, Größe, Zahl der Ärzte und Fachgruppen.</p>
+<div class="row" style="margin-top:18px"><a class="btn" href="#k-bogen">Ambulant-Kompass starten</a><a class="btn2" href="#k-team">Ihr Team einladen</a></div>
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<div class="row" style="gap:40px;border-top:1px solid var(--line);padding-top:56px">
+<div class="ph ph-img ph-portrait" style="width:160px;height:190px"><img src="assets/img/wmc-amb_portrait-doerr_v1.jpg" alt="Dr. med. Susanne Dörr, MHBA" loading="lazy" decoding="async"></div>
+<div style="flex:1 1 360px">
+<h2 class="h2" style="font-size:26px;margin-bottom:8px">Lieber gleich sprechen?</h2>
+<p class="p">Dr. med. Susanne Dörr, MHBA · Principal Ambulante Medizin, Digitalisierung und Daten</p>
+<p class="p"><span data-kontakt-mail></span></p>
+<div class="row"><a class="btn" href="#anfrage">Gespräch anfragen</a><a class="btn2" href="#start">Zurück zu Ambulante Medizin</a></div>
+</div>
+</div>
+</div></section>
+</main>
+
+<!-- ============ So arbeiten wir ============ -->
+<main class="view" id="v-arbeitsweise" hidden>
+<section class="sec" style="background:var(--soft);padding-block:72px"><div class="wrap">
+<p class="kick">So arbeiten wir mit Ihnen</p>
+<h1 class="ph1">Erst die Landkarte, dann die Tiefe, wo sie sich lohnt.</h1>
+<p class="lead">Jeder Schritt hat für sich einen Nutzen. Sie entscheiden nach jedem Schritt, ob und wie es weitergeht.</p>
+<ol class="pbar" aria-label="Ablauf"><li>Erster Selbstcheck</li><li>Potenzialanalyse</li><li>Handlungsfelder</li><li>Konzeption</li><li>Umsetzung</li></ol>
+</div></section>
+
+<section class="sec"><div class="wrap" style="max-width:960px">
+<div class="path">
+<div class="stn k"><div class="dot" aria-hidden="true"></div><div>
+<p class="tagline">Erster Selbstcheck</p><h2 class="h3" style="font-size:24px">Ambulant-Kompass</h2>
+<p class="lq">Wo steht Ihre ambulante Medizin nach eigener Einschätzung?</p>
+<p class="p">Kostenfrei und vollständig automatisiert. Sie beantworten kurze Fragen zu allen 13 Bausteinen, allein oder mit Ihrem Team.</p>
+<p class="p"><b style="color:var(--ink)">Ergebnis:</b> Spinnennetz je Baustein im Vergleich zu Zielwerten, Ihre drei wichtigsten Handlungsfelder, erste Maßnahmenempfehlungen und eine Einladung zum unverbindlichen Erstgespräch.</p>
+<a class="btn2" href="#kompass">Zum Ambulant-Kompass</a>
+</div></div>
+<div class="stn"><div class="dot" aria-hidden="true"></div><div>
+<p class="tagline">Potenzialanalyse · Einstieg</p><h2 class="h3" style="font-size:24px">Basis-Check</h2>
+<p class="lq">Wo steht Ihre ambulante Medizin gegen Markt und Fachgruppe?</p>
+<p class="p">Eine Analyse aus Ihren Zahlen, ohne Termin vor Ort und ohne Interviews:</p>
+<ul class="ul" style="margin-bottom:14px"><li>Leistung je Arzt: Umsatz und Fälle im Vergleich zur Fachgruppe</li><li>Kosten: richtig zugeordnet, im Vergleich zu Benchmarks, einzelne Kostenblöcke</li></ul>
+<p class="p"><b style="color:var(--ink)">Ergebnis:</b> Sie sehen, wo Ihre Handlungsfelder liegen und in welcher Größenordnung. Maßnahmen leiten wir bewusst erst im nächsten Schritt ab.</p>
+<p class="hint">Auch als Teil der 360-Grad-Analyse Ihres Krankenhauses, dann mit Blick auf MVZ und Klinikambulanzen.</p>
+</div></div>
+<div class="stn"><div class="dot" aria-hidden="true"></div><div>
+<p class="tagline">Handlungsfelder</p><h2 class="h3" style="font-size:24px">Performance-Check</h2>
+<p class="lq">Wo verliert Ihre ambulante Medizin Zeit, Erlös und Sicherheit?</p>
+<p class="p">Alle 13 Bausteine. Wir werten Ihre Zahlen, Unterlagen, Raumpläne und Kalender aus, führen Interviews, begehen Ihre Standorte und hospitieren bei Bedarf.</p>
+<p class="p"><b style="color:var(--ink)">Ergebnis:</b> Bewertung und Maßnahmenempfehlung je Ebene und Baustein: strategische Positionierung, Betriebsorganisation und rechtliche Compliance.</p>
+</div></div>
+<div class="stn"><div class="dot" aria-hidden="true"></div><div>
+<p class="tagline">Konzeption</p><h2 class="h3" style="font-size:24px">Fokus-Check</h2>
+<p class="lq">Welche Konzepte und Strukturen bringen Sie in Ihren Handlungsfeldern weiter?</p>
+<p class="p">Wir gehen genau dort in die Tiefe, wo Ihr größter Hebel liegt. Buchbar nach dem Basis-Check oder dem Performance-Check, als Bündel oder je Baustein:</p>
+<div class="dd"><div>Strategie<small>Strategisches Ziel, Markt und Wettbewerb, Leistungsportfolio und Vergütungswege, Kooperation</small></div><div style="border-left-color:#998579">Performancesteigerung<small>Patientensteuerung, Prozesse, Personaleinsatz, Räume und Infrastruktur</small></div><div style="border-left-color:#998579">Abrechnung und Budgetsteuerung</div><div style="border-left-color:#998579">Controlling</div><div style="border-left-color:#998579">Sachkosten</div><div style="border-left-color:#998579">Digitalisierung und KI</div><div style="border-left-color:#4E5766">Regulatorik und Compliance</div></div>
+<p class="p" style="margin-top:14px"><b style="color:var(--ink)">Ergebnis:</b> ein klares Zielbild mit konkreten Maßnahmen und Zeitplan, zum Beispiel für Ihr Leistungsportfolio, Ihre Personaleinsatzplanung oder Ihr Raumkonzept.</p>
+</div></div>
+<div class="stn"><div class="dot" aria-hidden="true"></div><div>
+<p class="tagline">Umsetzung</p><h2 class="h3" style="font-size:24px">Umsetzungsbegleitung</h2>
+<p class="lq">Wie werden die Maßnahmen wirksam?</p>
+<p class="p">Nach Ihrem Bedarf: Wir setzen gemeinsam mit Ihrem Team vor Ort um, führen Standards ein und messen, was sich verändert.</p>
+</div></div>
+</div>
+<div style="border:1px solid var(--line);border-left:4px solid var(--ink);padding:18px 22px;margin-top:8px;background:var(--soft)"><p class="p" style="margin:0">Sie können auch direkt mit dem Basis-Check oder einem Fokus-Check einsteigen.</p></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<div class="row" style="gap:40px;border-top:1px solid var(--line);padding-top:56px;justify-content:space-between">
+<div style="flex:1 1 420px"><h2 class="h2" style="font-size:26px;margin-bottom:8px">Welcher Einstieg passt zu Ihnen?</h2><p class="p">Wir klären das in einem kurzen Gespräch. Dr. med. Susanne Dörr, MHBA<span data-kontakt-mail="inline"></span></p></div>
+<div class="row"><a class="btn" href="#anfrage">Gespräch anfragen</a><a class="btn2" href="#kompass">Ambulant-Kompass starten</a></div>
+</div>
+</div></section>
+</main>
+
+<!-- ============ Cyber-Check ============ -->
+<main class="view" id="v-cyber" hidden>
+<section>
+<div class="khero"><div class="wrap">
+<p class="kick">Cyber-Check</p>
+<h1>Cyber-Sicherheit: Wo steht Ihre Einrichtung?</h1>
+<p style="max-width:780px">Fünf kurze Fragen, etwa eine Minute. Sie sehen sofort eine erste Einordnung zu NIS-2, zur Registrierung beim BSI und zum geplanten Sofortprogramm Cybersicherheit des Bundesministeriums für Gesundheit. Ihre Antworten werden nur gespeichert, wenn Sie uns am Ende Ihre Kontaktdaten senden.</p>
+<p class="knote testonly">Testbetrieb: Antworten werden nicht gesendet und nicht gespeichert.</p>
+</div></div>
+<div class="sec"><div class="wrap" style="max-width:900px">
+<div class="kcard">
+<div id="cy-fragen"></div>
+<p class="kerr" id="cy-err" hidden>Bitte beantworten Sie alle Fragen.</p>
+<div class="row" style="justify-content:space-between;margin-top:22px"><a class="btn2" href="#kompass">Zum Ambulant-Kompass</a><button class="btn" id="cy-go" type="button">Einordnung anzeigen</button></div>
+</div>
+
+<div id="cy-erg" hidden>
+<div class="kcard" style="margin-top:28px">
+<p class="kick" style="margin:0 0 6px">Ihre Einordnung</p>
+<h2 id="cy-einordnung"></h2>
+<p id="cy-einordnung-text" style="margin:0"></p>
+</div>
+<div class="kcard" style="margin-top:20px">
+<h3>Ihre nächsten Schritte</h3>
+<ol class="cy-list" id="cy-empf"></ol>
+</div>
+<div class="kcard" style="margin-top:20px;border-top-color:#4E5766">
+<h3 id="cy-prog-titel"></h3>
+<div id="cy-prog"></div>
+<p class="knote" id="cy-stand" style="margin:8px 0 0"></p>
+<div class="row" style="margin-top:16px"><a class="btn2" id="cy-sa" href="https://cybersicherheit-gesundheitswesen.de/" target="_blank" rel="noopener">Self-Assessment des BMG</a><a class="btn2" id="cy-info" href="#" target="_blank" rel="noopener" hidden>Vorgehen und häufige Fragen</a></div>
+</div>
+<p class="knote" id="cy-hinweis" style="margin-top:16px"></p>
+
+<div class="kcard" style="margin-top:28px;border-top-color:var(--taupe)" id="cy-kontakt">
+<h3>Möchten Sie über Ihr Ergebnis sprechen?</h3>
+<p class="knote" style="margin:0">Freiwillig: Senden Sie uns Ihre Kontaktdaten, dann melden wir uns. Mit Ihren Kontaktdaten übermitteln wir auch Ihre Antworten und Ihre Einordnung.</p>
+<form id="cyf" novalidate>
+<div class="kform">
+<label>Name *<input id="cy-name" autocomplete="name"></label>
+<label>Einrichtung<input id="cy-einr" autocomplete="organization"></label>
+<label>E-Mail *<input id="cy-mail" type="email" autocomplete="email"></label>
+<label>Telefon<input id="cy-tel" type="tel" autocomplete="tel"></label>
+</div>
+<input class="hp" id="cy-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="kcons"><label><input type="checkbox" id="cy-ok"><span>Ich bin einverstanden, dass WMC Healthcare meine Kontaktdaten, Antworten und Einordnung speichert, um mich zur Cyber-Sicherheit zu kontaktieren. Die Einwilligung kann ich jederzeit widerrufen. Einzelheiten stehen in den <a data-link="datenschutz" href="#">Datenschutzhinweisen</a>. *</span></label></div>
+<p class="kerr" id="cy-ferr" hidden></p>
+<div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" type="submit">Kontaktdaten senden</button></div>
+<div class="sendstatus" id="cy-status" hidden></div>
+</form>
+</div>
+</div>
+</div></div>
+</section>
+</main>
+
+<!-- ============ Ambulant-Kompass: Bogen und Ergebnis (Klick-Dummy) ============ -->
+<main class="view" id="v-bogen" hidden>
+
+<!-- Start -->
+<section id="s-start">
+<div class="khero"><div class="wrap">
+<p class="kick">Ambulant-Kompass</p>
+<h1>Wo steht Ihre ambulante Medizin?</h1>
+<p style="max-width:780px">Sie beantworten kurze Fragen mit Ja oder Nein, die aufeinander aufbauen. Direkt im Anschluss sehen Sie Ihr Profil mit den drei wichtigsten Handlungsfeldern und ersten Empfehlungen; den Bericht erhalten Sie zusätzlich als PDF per E-Mail. Dauer: 5 bis maximal 10 Minuten.</p>
+<p class="knote testonly">Testbetrieb: Antworten werden nicht gesendet und nicht gespeichert.</p>
+</div></div>
+<div class="sec"><div class="wrap">
+<h2>Was trifft auf Ihr Haus zu?</h2>
+<div class="tiles" id="tiles"></div>
+<div id="rolebox" hidden style="margin-top:28px">
+<div class="kcard">
+<h3>In welcher Funktion füllen Sie den Bogen aus?</h3>
+<div class="kchips" id="roles" role="group" aria-label="Funktion"></div>
+<p class="khint" id="hinw" hidden></p>
+<p class="khint">Antworten Sie mit Ja, wenn die Aussage für Ihr Haus heute im Wesentlichen zutrifft. Wenn Sie unsicher sind, antworten Sie mit Nein.</p>
+<div class="row" style="margin-top:20px"><button class="btn" id="go" type="button" disabled>Ambulant-Kompass starten</button><button class="btn2" id="goK" type="button" disabled hidden>Kurzversion</button></div>
+</div>
+</div>
+<div class="kcard" data-cyber style="margin-top:20px;border-top-color:#4E5766">
+<h3>Wie steht es um Ihre Cyber-Sicherheit?</h3>
+<p class="knote" style="margin:0 0 14px">Fünf Fragen, etwa eine Minute: erste Einordnung zu NIS-2, zur Registrierung beim BSI und zum Sofortprogramm Cybersicherheit des Bundes.</p>
+<a class="btn2" data-link="cyber" href="#">Cyber-Check starten</a>
+</div>
+<div class="kcard" style="margin-top:20px;border-top-color:var(--taupe)">
+<h3>Bericht ohne Ausfüllen ansehen</h3>
+<p class="knote" style="margin:0">Fiktive Beispielhäuser zeigen, wie der Bericht aussieht, auch für einen Team-Check.</p>
+<div class="kchips" id="bsp"></div>
+</div>
+</div></div>
+</section>
+
+<!-- Fragen -->
+<section id="s-frage" hidden class="sec"><div class="wrap" style="max-width:900px">
+<p class="kick" id="fweg"></p>
+<div class="kcard">
+<div class="prog" id="prog" aria-label="Fortschritt"></div>
+<p class="kick" id="febene" style="margin-top:18px"></p>
+<h2 id="fname"></h2>
+<div id="qs"></div>
+<label for="anm" style="display:block;margin-top:14px"><b style="color:var(--ink)">Anmerkung</b> <span class="knote">(freiwillig)</span></label>
+<textarea id="anm" placeholder="Zum Beispiel: gilt nur für einen Standort"></textarea>
+<div class="row" style="justify-content:space-between;margin-top:18px"><button class="btn2" id="back" type="button">Zurück</button><button class="btn" id="next" type="button">Weiter</button></div>
+</div>
+</div></section>
+
+<!-- Zusatzfrage Einstieg c -->
+<section id="s-zusatz" hidden class="sec"><div class="wrap" style="max-width:900px"><div class="kcard">
+<p class="kick">Eine letzte Frage</p>
+<h2>Steuern Sie Ihre MVZ anders als Ihre Klinikambulanzen?</h2>
+<div class="kchips" id="zus" role="group" aria-label="Antwort"><button type="button" class="kchip" data-v="Ja">Ja</button><button type="button" class="kchip" data-v="Nein">Nein</button><button type="button" class="kchip" data-v="Teils">Teils</button></div>
+<label for="zuswo" style="display:block;margin-top:16px"><b style="color:var(--ink)">Wo vor allem?</b> <span class="knote">(freiwillig)</span></label>
+<textarea id="zuswo"></textarea>
+<div class="row" style="justify-content:flex-end;margin-top:18px"><button class="btn" id="zusgo" type="button">Weiter</button></div>
+</div></div></section>
+
+<!-- Abschluss: Angaben, Kontakt, Einwilligungen -->
+<section id="s-abschluss" hidden class="sec"><div class="wrap" style="max-width:900px">
+<div class="kcard">
+<p class="kick">Fast geschafft</p>
+<h2>Angaben zu Ihrer Einrichtung</h2>
+<p class="knote" style="margin:0">Damit wir Ihren Bericht einordnen können. Pflichtangaben sind mit * markiert.</p>
+<div class="kform">
+<label>Trägerschaft *<select id="f-traeger"></select></label>
+<label>Bundesland *<select id="f-land"></select></label>
+<label data-w="a c">Zahl der MVZ-Standorte *<input id="f-standorte" type="number" min="1" step="1" inputmode="numeric"></label>
+<label data-w="a c">Zahl der Arztsitze *<input id="f-sitze" type="number" min="0" step="0.25" inputmode="decimal"></label>
+<label data-w="b c">Zahl der Betten *<input id="f-betten" type="number" min="0" step="1" inputmode="numeric"></label>
+<label data-w="b c">Fachabteilungen mit ambulanten Sprechstunden *<input id="f-abteilungen" type="number" min="0" step="1" inputmode="numeric"></label>
+</div>
+<fieldset class="kfs" data-w="b c"><legend id="f-ergebnis-frage"></legend><div class="kchips" id="f-ergebnis" role="group"></div></fieldset>
+</div>
+<div class="kcard" id="vgl-box">
+<p class="kick">Freiwillig</p>
+<h2>Ihr Haus in Zahlen</h2>
+<p class="knote" style="margin:0">Vergleichen Sie bis zu drei Arztsitze mit dem bundesweiten Median Ihrer Fachgruppe. Im Bericht sehen Sie dann einen groben Richtwert für Ihr Potenzial.<span class="testbadge testonly" id="vgl-test" hidden>Testwerte</span></p>
+<div id="vgl-sitze"></div>
+<button class="btn2" id="vgl-plus" type="button">Weiteren Sitz vergleichen</button>
+<div class="kform" style="margin-top:18px">
+<label data-w="a c">Ergebnis Ihres MVZ nach Umlagen<select id="f-umlagen"></select></label>
+<label>Wird Ihr Honorar abgestaffelt?<select id="f-abstaffelung"></select></label>
+</div>
+</div>
+<div class="kcard">
+<p class="kick">Ihr Bericht</p>
+<h2>Wohin dürfen wir Ihren Bericht senden?</h2>
+<p class="knote" style="margin:0">Name und E-Mail brauchen wir, um Ihnen den Bericht als PDF zu senden.</p>
+<div class="kform">
+<label>Name *<input id="f-name" autocomplete="name"></label>
+<label>Einrichtung<input id="f-einrichtung" autocomplete="organization"></label>
+<label>E-Mail *<input id="f-mail" type="email" autocomplete="email"></label>
+<label>Telefon<input id="f-tel" type="tel" autocomplete="tel"></label>
+<label>Team-Code<input id="f-team" placeholder="nur bei Einladung zum Team-Check"></label>
+</div>
+<div class="kcons">
+<label><input type="checkbox" id="c-auswertung"><span>Ich willige ein, dass WMC Healthcare meine Angaben auswertet und mir den Bericht per E-Mail sendet. *</span></label>
+<label><input type="checkbox" id="c-kontakt"><span>WMC Healthcare darf mich zu meinem Ergebnis kontaktieren. (freiwillig)</span></label>
+<label><input type="checkbox" id="c-radar"><span>Meine Angaben dürfen anonymisiert für Vergleiche und den Report ambulante Medizin genutzt werden. (freiwillig)</span></label>
+<p class="knote">Einzelheiten finden Sie in der <a data-link="datenschutz" href="#" style="color:var(--ink)">Datenschutzerklärung</a>. Sie können Ihre Einwilligungen jederzeit widerrufen.</p>
+</div>
+<input type="text" id="f-hp" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="kerr" id="f-err" hidden role="alert"></p>
+<div class="row" style="justify-content:space-between;margin-top:18px"><button class="btn2" id="abs-back" type="button">Zurück</button><button class="btn" id="abs-go" type="button">Bericht anzeigen und senden</button></div>
+<p class="knote testonly" style="margin-top:12px">Testbetrieb: Es werden keine Daten gesendet.</p>
+</div>
+</div></section>
+
+<!-- Bericht -->
+<section id="s-erg" hidden class="sec"><div class="wrap">
+<div class="rep">
+<div class="rhead"><div><p class="kick" style="margin:0">Ambulant-Kompass · Ihr Bericht</p><h2 id="rt" style="margin:4px 0 2px">Ihr Profil</h2><p class="knote" id="rsub" style="margin:0"></p></div><div class="knote" id="rmeta" style="text-align:right"></div></div>
+<div class="chart"><svg id="netz" viewBox="0 0 720 520" role="img" aria-label="Netzdiagramm Ihres Profils"></svg></div>
+<div class="legend" id="legend"></div>
+<div id="spread" hidden></div>
+<div id="zahlen" class="zahlen" hidden></div>
+<h2 style="font-size:22px" class="pb">Ihre drei wichtigsten Handlungsfelder</h2>
+<div class="gaps" id="gaps"></div>
+<details class="sount" id="sount"></details>
+<p class="wlink"><a href="#arbeitsweise">Mehr zu unseren Leistungen und wie wir arbeiten</a></p>
+<div class="leg5 pb" aria-label="Legende">
+<p class="kick" style="margin:26px 0 8px">Legende</p>
+<div class="lg"><b>1 Anfang</b><span>Grundlage noch nicht geklärt</span></div><div class="lg"><b>2 Ansätze</b><span>geklärt, Festlegungen fehlen</span></div><div class="lg"><b>3 etabliert</b><span>Regeln stehen, Wirkung noch nicht gemessen</span></div><div class="lg"><b>4 gesteuert</b><span>wird gemessen; Zielwert (gestrichelte Linie)</span></div><div class="lg"><b>5 Idealzustand</b><span>überdurchschnittlich: gemessen und nachgesteuert</span></div>
+<p class="knote" style="margin:8px 0 0;grid-column:1/-1">Orange: Ihre drei wichtigsten Handlungsfelder.</p>
+</div>
+<div style="overflow-x:auto;margin-top:16px"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
+<p id="zusout" class="knote" style="margin-top:14px" hidden></p>
+<div class="cyber" data-cyber><div><p class="kick" style="margin:0 0 4px">Ergänzend</p><b>Wie steht es um Ihre Cyber-Sicherheit?</b><p class="knote" style="margin:4px 0 0">Fünf Fragen, etwa eine Minute: erste Einordnung zu NIS-2, zur Registrierung beim BSI und zum Sofortprogramm Cybersicherheit des Bundes.</p></div><a class="btn2" data-link="cyber" href="#">Cyber-Check starten</a></div>
+<div class="kcta"><p style="margin:0"><b>Was ein Gespräch bringt:</b> Einordnung Ihres Profils, Vergleich mit anderen Häusern, nächste Schritte.</p><a class="btn2" id="k-anfrage" href="#anfrage" style="background:#FFFFFF">Gespräch anfragen</a></div>
+<p class="knote" id="rhint" style="margin-top:14px"></p>
+<div class="sendstatus" id="sendstatus" hidden></div>
+</div>
+<div class="row noprint" style="margin-top:20px;justify-content:flex-end"><button class="btn2" type="button" onclick="window.print()">Bericht als PDF</button><button class="btn" type="button" id="again">Neu beginnen</button></div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap"><span class="testonly">WMC Healthcare · Ambulante Medizin · Entwurf zur internen Abstimmung, Stand 08.12.2026 · Angaben in eckigen Klammern sind Platzhalter, ebenso Bilder und Kontaktdaten, Profilwerte fiktiv. Der Ambulant-Kompass läuft im Testbetrieb; Antworten werden nicht gesendet.</span><span class="liveonly">WMC Healthcare · Ambulante Medizin · <a data-link="impressum" href="#" style="color:inherit">Impressum</a> · <a data-link="datenschutz" href="#" style="color:inherit">Datenschutz</a></span></div></footer>
+<!-- 3D-Erzählung: three.js r128 (MIT-Lizenz) -->
+<script src="assets/js/three.min.js"></script>
+<script src="assets/js/seite-und-erzaehlung.js"></script>
+<!-- Ambulant-Kompass: Einstellungen (bei Inbetriebnahme anpassen), Inhalte (aus der Stammdatei), Ablauf -->
+<script src="assets/daten/kompass-einstellungen.js"></script>
+<script src="assets/daten/kompass-inhalte.js"></script>
+<script src="assets/js/kompass.js"></script>
+<!-- Cyber-Check: Inhalte (Texte, Fragen, Regeln) und Ablauf -->
+<script src="assets/daten/cyber-inhalte.js"></script>
+<script src="assets/js/cyber-check.js"></script>
+</body>
+</html>
